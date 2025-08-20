@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Charan Polimera — Portfolio</title>
+
+  <!-- Favicon -->
+  <link rel="shortcut icon" href=".\assests\images\logo.ico" type="image/x-icon">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href=".\assests\css\style.css" />
+</head>
+
+<body>
+  <main>
+    <!-- Sidebar (Glass card) -->
+    <aside class="sidebar" data-sidebar>
+      <div class="sidebar-info">
+        <figure class="avatar-box">
+          <img src=".\assests\images\my-avatar.png" alt="Charan Polimera" width="100" height="100" />
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="Charan Polimera">Charan Polimera</h1>
+          <p class="title">Java Developer</p>
+        </div>
+
+        <!-- <button id="show" class="info_more-btn" data-sidebar-btn>
+          <span>Show Contacts</span>
+          <ion-icon name="chevron-down"></ion-icon>
+        </button> -->
+      </div>
+
+      <div class="sidebar-info_more">
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+          <li class="contact-item">
+            <div class="icon-box"><ion-icon name="mail-outline"></ion-icon></div>
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+              <a href="mailto:charanpolimera098@gmail.com" class="contact-link">charanpolimera098@gmail.com</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box"><ion-icon name="phone-portrait-outline"></ion-icon></div>
+            <div class="contact-info">
+              <p class="contact-title">Phone</p>
+              <a href="tel:+917995653107" class="contact-link">+91 7995653107</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box"><ion-icon name="calendar-outline"></ion-icon></div>
+            <div class="contact-info">
+              <p class="contact-title">Birthday</p>
+              <time datetime="2002-11-18">Nov 18, 2002</time>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box"><ion-icon name="location-outline"></ion-icon></div>
+            <div class="contact-info">
+              <p class="contact-title">Location</p>
+              <address>Hyderabad, India</address>
+            </div>
+          </li>
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+          <li class="social-item"><a href="#" class="social-link"><ion-icon name="logo-facebook"></ion-icon></a></li>
+          <li class="social-item"><a href="#" class="social-link"><ion-icon name="logo-twitter"></ion-icon></a></li>
+          <li class="social-item"><a href="#" class="social-link"><ion-icon name="logo-instagram"></ion-icon></a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Nav bar -->
+      <nav class="navbar">
+  <ul class="navbar-list">
+    <li><a href="#" class="navbar-link active" onclick="showSection('about')">About</a></li>
+    <li><a href="#" class="navbar-link" onclick="showSection('resume')">Resume</a></li>
+    <li><a href="#" class="navbar-link" onclick="showSection('projects')">Projects</a></li>
+    <li><a href="#" class="navbar-link" onclick="showSection('contact')">Contact</a></li>
+  </ul>
+</nav>
+
+
+      <!-- ABOUT -->
+      <article class="about active" id="about" data-page="about">
+        <!-- Hero: modern gradient + typing text -->
+        <section class="hero">
+          <div class="hero-content">
+            <p class="eyebrow">Hello, I’m</p>
+            <h2 class="hero-title">Charan Polimera</h2>
+            <h3 class="hero-subtitle">
+              <span id="typeTarget">Java Developer</span>
+              <span class="cursor">|</span>
+            </h3>
+            <p class="hero-blurb">
+              I build robust, secure, and maintainable backend systems in Java & Spring Boot. Passionate about clean code, performance, and real-world problem solving.
+            </p>
+            <!-- <div class="hero-cta">
+              <a href="#" class="btn-primary" data-nav-link>Projects</a>
+              <a href="#" class="btn-ghost" data-nav-link>Contact</a>
+            </div> -->
+          </div>
+          <div class="hero-art">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
+          </div>
+        </section>
+
+        <!-- About Copy -->
+        <header><h2 class="h2 article-title">About me</h2></header>
+        <section class="about-text">
+          <p>
+            I'm a dedicated Java Developer with a strong passion for building robust, efficient, and maintainable backend systems. I specialize in Java programming and enjoy working on applications that solve real-world problems.
+          </p>
+          <p>
+            Aspiring backend developer with a solid foundation in Java, data structures, and SQL, recently expanded with hands-on experience in the Spring Framework (Core, Boot, MVC). Eager to contribute to building scalable, secure, and efficient backend systems.
+          </p>
+        </section>
+
+        <!-- Services -->
+        <section class="service">
+          <h3 class="h3 service-title">What I’m doing</h3>
+          <ul class="service-list">
+            <li class="service-item neon-card">
+              <div class="service-icon-box"><img src=".\assests\images\icon-design.svg" alt="Java" width="40" /></div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Java Developer</h4>
+                <p class="service-item-text">Building clean, scalable, production-ready services & APIs.</p>
+              </div>
+            </li>
+
+            <li class="service-item neon-card">
+              <div class="service-icon-box"><img src=".\assests\images\icon-dev.svg" alt="Web" width="40" /></div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Web Developer</h4>
+                <p class="service-item-text">High-quality web apps using Spring Boot and modern tooling.</p>
+              </div>
+            </li>
+            
+            <li class="service-item neon-card">
+              <div class="service-icon-box"><img src=".\assests\images\icon-dev.svg" alt="Web" width="40" /></div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">SQL Developer</h4>
+                <p class="service-item-text">High-quality web apps using Spring Boot and modern tooling.</p>
+              </div>
+            </li>
+
+          </ul>
+        </section>  
+        </article>
+
+        <!-- Hidden modal container kept for JS compatibility
+        <div class="modal-container" data-modal-container>
+          <div class="overlay" data-overlay></div>
+          <button class="modal-close-btn" data-modal-close-btn><ion-icon name="close-outline"></ion-icon></button>
+          <div class="modal-content"></div>
+        </div>
+      </article> -->
+    </break>
+
+      <!-- RESUME -->
+      <article class="resume" id="resume" data-page="resume">
+        <header><h2 class="h2 article-title">Resume</h2></header>
+
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box"><ion-icon name="book-outline"></ion-icon></div>
+            <h3 class="h3">Education</h3>
+          </div>
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Jawaharlal Nehru Technological University — GV</h4>
+              <span>2022 — 2025</span>
+              <p class="timeline-text">B.Tech in Computer Science and Engineering</p>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">M.R.A.G.R Govt Polytechnic</h4>
+              <span>2018 — 2022</span>
+              <p class="timeline-text">Diploma in Metallurgical Engineering</p>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Ideal English Medium High School</h4>
+              <span>2017 — 2018</span>
+              <p class="timeline-text">Secondary School Certificate</p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box"><ion-icon name="briefcase-outline"></ion-icon></div>
+            <h3 class="h3">Experience</h3>
+          </div>
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Full Stack Java & J2EE Web Technologies</h4>
+              <span>Dec 2024 — Mar 2025</span>
+              <p class="timeline-text">Hands-on with Spring Boot, MVC, REST APIs, and SQL.</p>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Java Programming</h4>
+              <span>2023 — 20</span>
+              <p class="timeline-text">Core Java, OOP, DSA fundamentals and problem solving.</p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="skill">
+          <h3 class="h3 skills-title">My skills</h3>
+          <ul class="skills-list content-card">
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">Java</h5><data value="80">80%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 80%"></div></div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">Spring Boot</h5><data value="70">70%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 70%"></div></div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">MySQL</h5><data value="80">80%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 80%"></div></div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">HTML</h5><data value="90">90%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 90%"></div></div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">CSS</h5><data value="90">90%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 90%"></div></div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">JavaScript</h5><data value="80">80%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 80%"></div></div>
+            </li>
+          </ul>
+        </section>
+      </article>
+
+      <!-- PROJECTS -->
+      <article class="projects" id="projects" data-page="projects">
+        <header><h2 class="h2 article-title">Projects</h2></header>
+
+        <div class="projects-container">
+          <!-- Use RELATIVE image paths inside your repo (put images in assets/images/) -->
+          <div class="project-card neon-card" onclick="openModal('quizApp')">
+            <img src=".\assests\images\QuizAppPng.png" alt="QuizApp">
+            <h3>QuizApp</h3>
+          </div>
+
+          <div class="project-card neon-card" onclick="openModal('WebScrapper')">
+            <img src=".\assests\images\WebScrapperPng.png" alt="Web Scrapper">
+            <h3>Web Scrapper</h3>
+          </div>
+
+          <div class="project-card neon-card" onclick="openModal('DVSUEB')">
+            <img src=".\assests\images\DVSUEBPng.png" alt="DVSUEB">
+            <h3>Decentralized Voting System Using Ethereum Blockchain</h3>
+          </div>
+
+          <div class="project-card neon-card" onclick="openModal('BugTracker')">
+            <img src=".\assests\images\BugTrackerPng.png" alt="Bug Tracker">
+            <h3>Bug Tracker</h3>
+          </div>
+
+          <div class="project-card neon-card" onclick="openModal('CWWS')">
+            <img src=".\assests\images\CWWSpng.png" alt="CWWS">
+            <h3>Contractor Workers Wages Sheet</h3>
+          </div>
+
+          <div class="project-card neon-card" onclick="openModal('taskManager')">
+            <img src=".\assests\images\TaskManagerPng.png" alt="Task Manager">
+            <h3>Task Manager</h3>
+          </div>
+        </div>
+
+        <!-- Modal -->
+        <div id="projectModal" class="modal">
+          <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modalTitle"></h2>
+            <img id="modalImage" src="" alt="Project Image" style="max-width:100%; border-radius:10px; margin:10px 0;">
+            <p id="modalDescription"></p>
+            <p><strong>Tech Stack:</strong> <span id="modalTech"></span></p>
+            <a id="modalLink" class="btn-primary inline" href="#" target="_blank" rel="noopener">View Project</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- CONTACT -->
+      <article class="contact" id="contact" data-page="contact">
+        <header><h2 class="h2 article-title">Contact</h2></header>
+
+        <section class="mapbox" data-mapbox>
+          <figure>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3805.298735158373!2d78.39378072609458!3d17.49324734974515!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb917a05776aff%3A0x45fa8570140559ee!2sNew%20Orange%20Hostel!5e0!3m2!1sen!2sin!4v1755670469824!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </figure>
+        </section>
+
+        <section class="contact-form">
+          <h3 class="h3 form-title">Contact Form</h3>
+          <form action="#" class="form" data-form>
+            <div class="input-wrapper">
+              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input />
+              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input />
+            </div>
+            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
+            <button class="form-btn" type="submit" disabled data-form-btn>
+              <ion-icon name="paper-plane"></ion-icon>
+              <span>Send Message</span>
+            </button>
+          </form>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <!-- JS -->
+  <script src=".\assests\js\script.js"></script>
+
+  <!-- Ionicons -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</body>
+</html>

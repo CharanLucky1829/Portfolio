@@ -79,7 +79,7 @@ const projectData = {
   quizApp: {
     title: 'QuizApp',
     image: './assets/images/QuizAppPng.png',
-    description: 'Spring Boot-based quiz platform with REST APIs for creating, retrieving, and submitting quizzes.',
+    description: 'Spring Boot–based quiz platform with REST APIs for creating, managing, and submitting quizzes. Supports scoring, multiple question types, and seamless integration with other services using Feign Client.',
     tech: 'Java, Spring Boot, MySQL, Feign Client',
     link: 'https://github.com/CharanLucky1829/quizapp'
   },
@@ -88,33 +88,38 @@ const projectData = {
     image: './assets/images/TaskManagerPng.png',
     description: 'To-do & task tracking web app with auth and persistent storage.',
     tech: 'Java, Spring Boot, Thymeleaf, PostgreSQL',
-    link: 'https://github.com/yourusername/taskmanager'
+    link: 'https://github.com/CharanLucky1829/TaskManager.git'
   },
   WebScrapper: {
     title: 'Web Scrapper',
     image: './assets/images/WebScrapperPng.png',
-    description: 'Scrapes websites to collect structured data for analysis.',
+    description: 'Automated web scraping tool to extract and structure data from websites. Uses Jsoup and Spring Boot to parse, store, and analyze large volumes of web content efficiently.',
     tech: 'Java, JSoup, Spring Boot',
-    link: 'https://github.com/yourusername/webscrapper'
+    link: 'https://github.com/CharanLucky1829/WebScrapper.git'
   },
   DVSUEB: {
-    title: 'Decentralized Voting System Using Ethereum Blockchain',
-    image: './assets/images/DVSUEBPng.png',
-    description: 'Secure, transparent voting leveraging smart contracts on Ethereum.',
-    tech: 'Solidity, Web3.js, JavaScript, Ethereum',
-    link: 'https://github.com/yourusername/DVSUEB'
-  },
+  title: 'Decentralized Voting System Using Ethereum Blockchain',
+  image: './assets/images/DVSUEBpng.jpg',
+  description: 'A secure and transparent voting platform built on Ethereum blockchain. The system leverages smart contracts to ensure votes cannot be altered or tampered with after submission. It provides end-to-end verifiability, meaning voters can confirm their vote was counted without compromising privacy.',
+  tech: `
+        Frontend: JavaScript, Web3.js, HTML, CSS 
+        Backend: Ethereum Smart Contracts (Solidity) 
+        Blockchain: Ethereum (Ganache for local development) 
+        Tools: MetaMask, Truffle, VS Code IDE`,
+  link: 'https://github.com/CharanLucky1829/Decentralized-Voting-System-Using-Etherium-Blockchain.git'
+},
+
   BugTracker: {
   title: 'Bug Tracker',
-  image: './assests/images/BugtrackerSS.png',
-  description: 'Track and manage software issues with roles and workflows.',
+  image: './assets/images/BugtrackerSS.png',
+  description: 'The Bug Tracker is a lightweight issue management system designed for software development teams. It enables testers and developers to report, track, and resolve bugs in a structured way, eliminating the chaos of managing issues through chat or spreadsheets.',
   tech: 'Java, Spring Boot, MySQL',
   link: 'https://github.com/CharanLucky1829/bug-tracker'
 },
   CWWS: {
     title: 'Contractor Workers Wages Sheet',
-    image: './assets/images/CWWSpng.png',
-    description: 'Manage wages, attendance, and payouts for contractors.',
+    image: './assets/images/CWWS.png',
+    description: 'The Contractor Workers Wages Sheet is a payroll and workforce management solution tailored for contractors and small organizations that employ daily wage workers. It simplifies the complex process of tracking attendance, calculating wages, and handling payouts.',
     tech: 'Java, Spring Boot, MySQL',
     link: 'https://github.com/yourusername/cwws'
   }
@@ -151,4 +156,7 @@ function showSection(sectionId) {
   }
 }
 
+(function(){
+   emailjs.init("N0l5k1pGJIYhxKaey");  // ✅ paste your actual Public Key here
+})();
 
